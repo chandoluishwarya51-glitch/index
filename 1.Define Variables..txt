@@ -1,0 +1,17 @@
+1.Define Variables.
+A variable is a name given to a memory location.It is the basic unit of storage in a program.
+
+2.Difference between snake_case and camelcase.
+The difference between snake_case and camelcase is the two styles in their use of spaces or
+underscore between word.
+Snake_case:
+	  snake_case is a variable naming convention where each word is in lower case,and
+separeted by under score.
+camelcase:  
+	  Camelcase is a naming protocol for giving file or attribute names that contain more
+than one word joined that all start with a capital letter.  
+3.What is meant by integer division.
+In Python, we can perform floor division using the // operator. This operator will divide the
+first argument by the second and round the result down to the nearest whole number, making it
+equivalent to the math. floor() function.
+
